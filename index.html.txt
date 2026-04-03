@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Мой бесплатный сайт</title>
+</head>
+<body>
+<h1>Добро пожаловать!</h1>
+<p>Это мой первый сайт, созданный с нуля и бесплатно.</p>
+</body>
+</html>
